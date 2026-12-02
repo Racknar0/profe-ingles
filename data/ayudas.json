@@ -815,5 +815,55 @@
   },
   "g_d22_1": {
     "consejo": "Remember that the negative auxiliary at the start expresses your expectation that the listener will agree with your observation."
+  },
+  "f_d23_2": {
+    "fragmentos": [
+      {
+        "texto": "Apparently",
+        "significado": "Aparentemente"
+      },
+      {
+        "texto": "they had some big ceremony",
+        "significado": "tuvieron una gran ceremonia"
+      },
+      {
+        "texto": "before I was born.",
+        "significado": "antes de que yo naciera."
+      }
+    ],
+    "ejemplo_en": "Apparently, the project was finished ahead of schedule.",
+    "ejemplo_es": "Aparentemente, el proyecto se terminó antes de lo previsto.",
+    "consejo": "Use 'Apparently' to report information you heard or inferred but did not witness yourself. Practice by describing news you read."
+  },
+  "f_d23_1": {
+    "fragmentos": [
+      {
+        "texto": "I mean,",
+        "significado": "O sea,"
+      },
+      {
+        "texto": "you're like,",
+        "significado": "estás como,"
+      },
+      {
+        "texto": "you're like all chaotic and twirly.",
+        "significado": "estás toda caótica y acelerada."
+      }
+    ],
+    "ejemplo_en": "You are like so nervous about the interview.",
+    "ejemplo_es": "Estás como muy nervioso por la entrevista.",
+    "consejo": "The phrase 'you're like' is often used as a filler or to describe someone's vibe. Keep the tone casual and light."
+  },
+  "v_d23_3": {
+    "consejo": "Use 'concerned' when worried about a situation or 'as far as [subject] is concerned' to introduce a specific topic."
+  },
+  "v_d23_2": {
+    "consejo": "In casual speech, 'through' can mean you are finished with a task or a relationship. Say 'I'm through with this' to show you are done."
+  },
+  "v_d23_1": {
+    "consejo": "This is a long word. Focus on the prefix 'mis-' which adds the sense of something going wrong."
+  },
+  "g_d23_1": {
+    "consejo": "Always place 'already' between the auxiliary verb (have/has) and the past participle. Use it to emphasize that the action is complete."
   }
 }

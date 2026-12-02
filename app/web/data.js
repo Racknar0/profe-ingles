@@ -3,11 +3,41 @@ window.BANCO_DATA = {
   "meta": {
     "estudiante": "Camilo Torres",
     "serie": "Friends",
-    "ultimo_dia": 22,
+    "ultimo_dia": 23,
     "episodio_actual": "S01E02 - The One with the Sonogram at the End",
-    "actualizado": "2026-11-26"
+    "actualizado": "2026-12-01"
   },
   "vocabulario": [
+    {
+      "id": "v_d23_3",
+      "dia": 23,
+      "episodio": "S01E02",
+      "en": "concerned",
+      "es": "En lo que respecta / preocupado",
+      "ejemplo": "As far as my parents are concerned, Ross can do no wrong.",
+      "ejemplo_es": "En lo que respecta a mis papás, Ross no hace nada mal.",
+      "fonetica": "kon-sérnd"
+    },
+    {
+      "id": "v_d23_2",
+      "dia": 23,
+      "episodio": "S01E02",
+      "en": "through",
+      "es": "Terminado / listo",
+      "ejemplo": "Are you through with that?",
+      "ejemplo_es": "¿Ya terminaste con eso?",
+      "fonetica": "zru"
+    },
+    {
+      "id": "v_d23_1",
+      "dia": 23,
+      "episodio": "S01E02",
+      "en": "misunderstanding",
+      "es": "Malentendido",
+      "ejemplo": "There's some kind of misunderstanding.",
+      "ejemplo_es": "Hay algún tipo de malentendido.",
+      "fonetica": "mis-an-der-stán-ding"
+    },
     {
       "id": "v_d22_3",
       "dia": 22,
@@ -380,6 +410,42 @@ window.BANCO_DATA = {
     }
   ],
   "frases": [
+    {
+      "id": "f_d23_2",
+      "dia": 23,
+      "episodio": "S01E02",
+      "personaje": "Monica",
+      "en": "Apparently they had some big ceremony before I was born.",
+      "es": "Aparentemente hicieron una gran ceremonia antes de que yo naciera.",
+      "bloques": [
+        {
+          "en": "Apparently they had some big ceremony",
+          "fonetica": "a-pé-rent-li-dei-jad-sam-big-sé-re-mo-ni"
+        },
+        {
+          "en": "before I was born.",
+          "fonetica": "bi-fór-ai-was-bórn"
+        }
+      ]
+    },
+    {
+      "id": "f_d23_1",
+      "dia": 23,
+      "episodio": "S01E02",
+      "personaje": "Phoebe",
+      "en": "I mean, you're like, you're like all chaotic and twirly.",
+      "es": "O sea, estás como... estás como toda caótica y acelerada.",
+      "bloques": [
+        {
+          "en": "I mean, you're like,",
+          "fonetica": "ai-mín-yur-láik"
+        },
+        {
+          "en": "you're like all chaotic and twirly.",
+          "fonetica": "yur-laik-ól-kei-á-tik-an-tuér-li"
+        }
+      ]
+    },
     {
       "id": "f_d22_2",
       "dia": 22,
@@ -935,12 +1001,45 @@ window.BANCO_DATA = {
   ],
   "gramatica": [
     {
+      "id": "g_d23_1",
+      "dia": 23,
+      "episodio": "S01E02",
+      "titulo": "Decir que algo 'ya' pasó: already + Presente Perfecto",
+      "uso": "Sirve para decir que una acción ya ocurrió (y muchas veces implica que no hace falta repetirla).",
+      "formula": "[Sujeto] + have / has ('ve / 's) + already + [verbo en participio]",
+      "ejemplos": [
+        {
+          "en": "Then I've already seen this one!",
+          "es": "¡Entonces ya vi este!"
+        },
+        {
+          "en": "She's already fluffed that pillow.",
+          "es": "Ella ya esponjó esa almohada."
+        }
+      ]
+    },
+    {
       "id": "g_d22_1",
       "dia": 22,
       "episodio": "S01E02",
       "titulo": "Preguntas negativas para confirmar o mostrar sorpresa: Isn't...? / Doesn't...?",
       "uso": "Sirve cuando ya sospechas la respuesta o te sorprende algo y buscas confirmación (como decir \"¿No te parece que...?\" o \"¿Acaso no es...?\").",
       "formula": "[Auxiliar negativo: Isn't / Doesn't / Don't] + [Sujeto] + [Verbo o Complemento]?",
+      "visual": {
+        "titulo": "Busca confirmación",
+        "ejemplo": 0,
+        "bloques": [
+          {
+            "etiqueta": "Auxiliar negativo + sujeto",
+            "texto": "Doesn't she",
+            "destacado": "Doesn't"
+          },
+          {
+            "etiqueta": "Verbo base + resto",
+            "texto": "seem a little angry?"
+          }
+        ]
+      },
       "ejemplos": [
         {
           "en": "Doesn't she seem a little angry?",
@@ -959,6 +1058,21 @@ window.BANCO_DATA = {
       "titulo": "Comparación de igualdad: AS + adjetivo + AS",
       "uso": "Sirve para decir que dos cosas tienen el mismo nivel o importancia (tan ... como).",
       "formula": "AS + [adjetivo] + AS",
+      "visual": {
+        "titulo": "Compara dos cosas",
+        "ejemplo": 1,
+        "bloques": [
+          {
+            "etiqueta": "Lo que comparas",
+            "texto": "This coffee is"
+          },
+          {
+            "etiqueta": "Igualdad",
+            "texto": "as good as yesterday's.",
+            "destacado": "as good as"
+          }
+        ]
+      },
       "ejemplos": [
         {
           "en": "Kissing is as important as any part of it.",
@@ -977,6 +1091,21 @@ window.BANCO_DATA = {
       "titulo": "Pedir permiso o proponer con cortesía: Do you think it would be okay if I...",
       "uso": "Sirve para pedir un favor o invitar a alguien de forma educada sin sonar invasivo.",
       "formula": "Do you think it would be okay if I + [verbo en pasado]?",
+      "visual": {
+        "titulo": "Pide permiso",
+        "ejemplo": 1,
+        "bloques": [
+          {
+            "etiqueta": "Inicio de la pregunta",
+            "texto": "Do you think it would be okay if I"
+          },
+          {
+            "etiqueta": "Verbo en pasado",
+            "texto": "left early?",
+            "destacado": "left"
+          }
+        ]
+      },
       "ejemplos": [
         {
           "en": "Do you think it would be okay if I asked you out?",
@@ -995,6 +1124,21 @@ window.BANCO_DATA = {
       "titulo": "Lamento o suposición pasada: Should have + participio",
       "uso": "Sirve para decir 'debí haber...' o 'debería haber...'. En habla rápida suena 'shuda'.",
       "formula": "[Sujeto] + should have + [participio]",
+      "visual": {
+        "titulo": "Debí haber…",
+        "ejemplo": 0,
+        "bloques": [
+          {
+            "etiqueta": "Sujeto + should have",
+            "texto": "I should have"
+          },
+          {
+            "etiqueta": "Participio",
+            "texto": "known.",
+            "destacado": "known"
+          }
+        ]
+      },
       "ejemplos": [
         {
           "en": "I should have known.",
@@ -1824,6 +1968,56 @@ window.BANCO_DATA = {
     },
     "g_d22_1": {
       "consejo": "Remember that the negative auxiliary at the start expresses your expectation that the listener will agree with your observation."
+    },
+    "f_d23_2": {
+      "fragmentos": [
+        {
+          "texto": "Apparently",
+          "significado": "Aparentemente"
+        },
+        {
+          "texto": "they had some big ceremony",
+          "significado": "tuvieron una gran ceremonia"
+        },
+        {
+          "texto": "before I was born.",
+          "significado": "antes de que yo naciera."
+        }
+      ],
+      "ejemplo_en": "Apparently, the project was finished ahead of schedule.",
+      "ejemplo_es": "Aparentemente, el proyecto se terminó antes de lo previsto.",
+      "consejo": "Use 'Apparently' to report information you heard or inferred but did not witness yourself. Practice by describing news you read."
+    },
+    "f_d23_1": {
+      "fragmentos": [
+        {
+          "texto": "I mean,",
+          "significado": "O sea,"
+        },
+        {
+          "texto": "you're like,",
+          "significado": "estás como,"
+        },
+        {
+          "texto": "you're like all chaotic and twirly.",
+          "significado": "estás toda caótica y acelerada."
+        }
+      ],
+      "ejemplo_en": "You are like so nervous about the interview.",
+      "ejemplo_es": "Estás como muy nervioso por la entrevista.",
+      "consejo": "The phrase 'you're like' is often used as a filler or to describe someone's vibe. Keep the tone casual and light."
+    },
+    "v_d23_3": {
+      "consejo": "Use 'concerned' when worried about a situation or 'as far as [subject] is concerned' to introduce a specific topic."
+    },
+    "v_d23_2": {
+      "consejo": "In casual speech, 'through' can mean you are finished with a task or a relationship. Say 'I'm through with this' to show you are done."
+    },
+    "v_d23_1": {
+      "consejo": "This is a long word. Focus on the prefix 'mis-' which adds the sense of something going wrong."
+    },
+    "g_d23_1": {
+      "consejo": "Always place 'already' between the auxiliary verb (have/has) and the past participle. Use it to emphasize that the action is complete."
     }
   }
 };
